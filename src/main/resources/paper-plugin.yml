@@ -1,0 +1,6 @@
+name: "Rust-Test-Plugin"
+version: "SNAPSHOT"
+main: "com.theoparis.rustmc.RustMcPlugin"
+api-version: "1.21.8"
+folia-supported: true
+load: STARTUP
